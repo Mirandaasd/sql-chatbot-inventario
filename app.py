@@ -11,6 +11,7 @@ logging.basicConfig(level=logging.INFO)
 st.set_page_config(page_title='SQL Chatbot | Inventario', page_icon='📦', layout='wide')
 st.title('SQL Chatbot · Inventario y ventas')
 st.caption('Base de Datos II · U3 · Python / PostgreSQL / Gemini')
+st.caption("Universidad Privada de Tacna | Actividad Grupal 01-U3 | v1.1")
 
 with st.sidebar:
     st.header('Modo de acceso')
