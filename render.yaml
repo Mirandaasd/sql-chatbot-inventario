@@ -1,0 +1,21 @@
+﻿services:
+  - type: web
+    name: sql-chatbot-inventario
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python db.py && streamlit run app.py --server.address=0.0.0.0 --server.port=$PORT --server.headless=true
+    healthCheckPath: /_stcore/health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.1-flash-lite
+      - key: WRITE_ACCESS_CODE
+        sync: false
+

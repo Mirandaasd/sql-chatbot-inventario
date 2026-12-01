@@ -1,0 +1,12 @@
+Actividad Grupal 01-U3: SQL Chatbot App development
+
+Integrantes: [nombres reales]
+Repositorio: https://github.com/Mirandaasd/sql-chatbot-inventario
+Aplicación: [URL pública verificada]
+Artículos:
+- [Nombre integrante 1]: [URL]
+- [Nombre integrante 2]: [URL]
+- [Nombre integrante 3]: [URL]
+Video (menos de 5 minutos): [URL]
+
+Completar los marcadores con enlaces reales y enviar el mensaje al grupo del curso.

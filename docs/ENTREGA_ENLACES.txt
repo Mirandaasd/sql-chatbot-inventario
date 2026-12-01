@@ -1,0 +1,28 @@
+UNIVERSIDAD PRIVADA DE TACNA
+Base de Datos II - Actividad Grupal 01-U3: SQL Chatbot App development
+Proyecto: SQL Chatbot de inventario y ventas
+
+INTEGRANTES (usar los datos reales del equipo)
+1. Nombre completo - código:
+2. Nombre completo - código:
+3. Nombre completo - código:
+
+ENLACES PÚBLICOS (revisar en una ventana privada antes de entregar)
+Repositorio: https://github.com/Mirandaasd/sql-chatbot-inventario
+Aplicación desplegada:
+GitHub Actions (workflow): https://github.com/Mirandaasd/sql-chatbot-inventario/actions
+Artículo integrante 1:
+Artículo integrante 2:
+Artículo integrante 3:
+Video público (duración máxima: 5 minutos):
+
+LISTA FINAL
+[ ] Repositorio público accesible sin iniciar sesión.
+[ ] Aplicación en la nube accesible; se probaron consultas y cambios autorizados.
+[ ] Workflow de Actions en verde y despliegue automático comprobado en Render.
+[ ] Los tres artículos están publicados con autores, capturas y enlaces reales.
+[ ] El video se publicó en una red pública y dura menos de cinco minutos.
+[ ] Los enlaces se enviaron al grupo de Telegram.
+[ ] No se incluyeron claves, URLs privadas de bases de datos ni enlaces de administración.
+
+Completar esta ficha solo con URLs verificadas. Guardarla dentro del ZIP que se subirá al aula.
